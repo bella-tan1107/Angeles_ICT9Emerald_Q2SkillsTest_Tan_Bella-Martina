@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>OBMC Enroll Now</title>
+</head>
+<style>
+	.enroll{
+		background-image: url(obmc.png);
+	}
+	.container1{
+		background-color: skyblue;
+		height: 700px;
+		width: 300px;
+	}
+</style>
+<body>
+	<div align="center" class="enroll">
+		<div align="center" class="container1">
+		<br>
+	<h2>OBMC Student Enrollment Form</h2>
+		<form>
+		<h3>Student Information</h3>
+		<label for="fname"> Full Name: </label>
+		<br>
+		<input type="text" id="fname" name="fname" placeholder="Enter your full name">
+		<br>
+		<label for="bday"> Date of Birth: </label>
+		<br>
+		<input type="text" id="bday" name="bday" placeholder="mm-dd-yyyy">
+		<br>
+		<h4>Gender:</h4> 
+		<select id="Gender" name="gender">
+			<option value="Female">Female</option>
+			<option value="Male"> Male </option>
+		</select>
+		<h4>Grade Level:</h4>
+		<select id="Grade Level" name="Grade level">
+			<option value="1">1</option>
+			<option value="2"> 2 </option>
+			<option value="3">3</option>
+			<option value="4"> 4 </option>
+			<option value="5">5</option>
+			<option value="6"> 6 </option>
+			<option value="7">7</option>
+			<option value="8"> 8 </option>
+			<option value="9">9</option>
+			<option value="10"> 10 </option>
+			<option value="11">11</option>
+			<option value="12"> 12 </option>
+		</select>
+		<h3>Contact Details</h3>
+		<label for="contact"> Contact Number </label>
+		<br>
+		<input type="contact" id="contact" name="contact" placeholder="Enter your contact number">
+		<br>
+		<label for="email"> Email Address: </label>
+		<br>
+		<input type="text" id="email" name="email" placeholder="Enter your email">
+		<br>
+		<h3>Form of Classes</h3>
+		<input type="radio" id="Online" name="online" value="online">
+		<label for="online">Online </label>
+		<br>
+		<input type="radio" id="f2f" name="f2f" value="f2f">
+		<label for="f2f">Face-to-face</label>
+		<br>
+		<input type="checkbox" id="info" name="info" value="comfirm">
+		<label for="info">I comfirm that the information here is true and complete</label>
+		<br>
+		<input type="submit" value="Submit">
+		<br>
+	</form>
+	<br>
+</div>
+<br>
+</body>
+</html>
